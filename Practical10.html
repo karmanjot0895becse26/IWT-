@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Accessible Student Portal</title>
+</head>
+<body>
+
+<header>
+    <h1>College Student Portal</h1>
+</header>
+
+<nav aria-label="Main Navigation">
+    <a href="#home">Home</a> |
+    <a href="#courses">Courses</a> |
+    <a href="#feedback">Feedback</a>
+</nav>
+
+<main>
+    <section id="home">
+        <h2>Welcome Students</h2>
+        <img src="chitkra.jpg"
+             alt="College campus building"
+             width="200">
+    </section>
+
+    <section id="courses">
+        <h2>Available Courses</h2>
+        <ul>
+            <li>B.Tech CSE</li>
+            <li>BCA</li>
+            <li>MCA</li>
+        </ul>
+    </section>
+
+    <section id="feedback">
+        <h2>Student Feedback</h2>
+
+        <form>
+            <label for="name">Name:</label>
+            <input type="text" id="name"
+                   required><br><br>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email"
+                   required><br><br>
+
+            <label for="message">Message:</label>
+            <textarea id="message"
+                      required></textarea><br><br>
+
+            <button type="submit">Submit</button>
+            <button type="reset">Reset</button>
+        </form>
+    </section>
+</main>
+
+<footer>
+    <p>Copyright 2026 College Portal</p>
+</footer>
+
+</body>
+</html>
+
+
