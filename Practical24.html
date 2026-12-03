@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Profile</title>
+
+    <style>
+        /* Element Selector */
+        body {
+            font-family: Arial;
+            background-color: lightgray;
+            color: black;
+        }
+
+        h1 {
+            color: blue;
+            text-align: center;
+        }
+
+        /* Class Selector */
+        .student {
+            background-color: white;
+            padding: 20px;
+            margin: 20px;
+            border-radius: 10px;
+        }
+
+        /* ID Selector */
+        #profile {
+            color: darkgreen;
+            text-align: center;
+        }
+
+        /* Attribute Selector */
+        input[type="text"] {
+            border: 2px solid blue;
+            padding: 5px;
+        }
+
+        /* Combined Selector */
+        .student p {
+            font-size: 16px;
+            color: purple;
+        }
+
+        /* Specificity Demonstration */
+        p {
+            color: red;
+        }
+
+        #special {
+            color: green;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <h1>Student Profile</h1>
+
+    <div class="student" id="profile">
+
+        <h2>Personal Information</h2>
+
+        <p><b>Name:</b> Karman Jot</p>
+        <p><b>Course:</b> B.Tech Computer Science</p>
+        <p><b>Semester:</b> First</p>
+        <p><b>University:</b> Chitkara University</p>
+
+        <h2>Student Details</h2>
+
+        <p id="special">I am a Computer Science student.</p>
+
+        <h2>Contact Information</h2>
+
+        <label>Enter Email:</label>
+        <input type="text" placeholder="Enter your email">
+
+    </div>
+
+</body>
+</html>
+
