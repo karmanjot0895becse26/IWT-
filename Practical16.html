@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Creative Learning Hub</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial;
+    background: #f4f6fb;
+}
+
+header {
+    background: #243b55;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+/* Pseudo-element */
+header h1::after {
+    content: "";
+    display: block;
+    width: 80px;
+    height: 4px;
+    background: orange;
+    margin: 10px auto;
+}
+
+nav {
+    background: #141e30;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 12px;
+}
+
+/* Pseudo-class */
+nav a:hover {
+    background: orange;
+    color: black;
+}
+
+.container {
+    width: 85%;
+    margin: 30px auto;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+}
+
+/* Pseudo-element */
+.card h2::before {
+    content: "★ ";
+    color: red;
+}
+
+.card h2::after {
+    content: " NEW";
+    color: green;
+    font-size: 12px;
+}
+
+/* Pseudo-classes */
+button:hover {
+    background: green;
+    color: white;
+}
+
+button:active {
+    transform: scale(0.97);
+}
+
+input:focus {
+    outline: 2px solid green;
+}
+
+button {
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+}
+
+footer {
+    background: #243b55;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+@media (max-width: 600px) {
+    .container {
+        width: 92%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Creative Learning Hub</h1>
+    <p>Learn something new every day</p>
+</header>
+
+<nav>
+    <a href="#">Home</a>
+    <a href="#">Courses</a>
+    <a href="#">About</a>
+    <a href="#">Contact</a>
+</nav>
+
+<div class="container">
+
+    <div class="card">
+        <h2>Welcome to Learning</h2>
+        <p>Explore new topics and improve your skills.</p>
+        <button>Explore Courses</button>
+    </div>
+
+    <div class="card">
+        <h2>Stay Updated</h2>
+        <p>Enter your email to receive updates.</p>
+        <input type="email" placeholder="Enter your email">
+        <br><br>
+        <button>Subscribe</button>
+    </div>
+
+</div>
+
+<footer>
+    © 2026 Creative Learning Hub
+</footer>
+
+</body>
+</html>
+
+ 
